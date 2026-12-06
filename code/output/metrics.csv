@@ -1,0 +1,9 @@
+label,method,phase,folds,instances,positive_class,accuracy,precision,recall,f1,weighted_f1,auc,kappa,tp,fp,fn,tn,build_ms,predict_ms,train_file,test_file,weka_version
+run1796591359163,BASELINE,cv10,10,3145,yes,0.517011,0.517011,1.000000,0.681618,NaN,0.498965,0.000000,1626,1519,0,0,17.621,0.443,data\classification\repurchase_rfm_train.arff,,3.8.6
+run1796591359163,BASELINE,test,0,3368,yes,0.569181,0.569181,1.000000,0.725449,NaN,0.500000,0.000000,1917,1451,0,0,1.189,5.663,data\classification\repurchase_rfm_train.arff,data\classification\repurchase_rfm_later.arff,3.8.6
+run1796591359163,DECISIONTREE,cv10,10,3145,yes,0.695390,0.710859,0.692497,0.701558,0.695474,0.739599,0.390627,1126,458,500,1061,20.258,0.447,data\classification\repurchase_rfm_train.arff,,3.8.6
+run1796591359163,DECISIONTREE,test,0,3368,yes,0.677553,0.743409,0.661972,0.700331,0.679090,0.691748,0.353886,1269,438,648,1013,8.877,0.874,data\classification\repurchase_rfm_train.arff,data\classification\repurchase_rfm_later.arff,3.8.6
+run1796591359163,NAIVEBAYES,cv10,10,3145,yes,0.694118,0.720452,0.667282,0.692848,0.694069,0.756285,0.389114,1085,421,541,1098,10.743,0.536,data\classification\repurchase_rfm_train.arff,,3.8.6
+run1796591359163,NAIVEBAYES,test,0,3368,yes,0.672506,0.753109,0.631716,0.687092,0.673910,0.739876,0.349076,1211,397,706,1054,8.330,2.918,data\classification\repurchase_rfm_train.arff,data\classification\repurchase_rfm_later.arff,3.8.6
+run1796591359163,RANDOMFOREST,cv10,10,3145,yes,0.662321,0.674289,0.670972,0.672626,0.662348,0.719101,0.323977,1091,527,535,992,344.315,28.291,data\classification\repurchase_rfm_train.arff,,3.8.6
+run1796591359163,RANDOMFOREST,test,0,3368,yes,0.653207,0.729614,0.620762,0.670800,0.654785,0.724110,0.309420,1190,441,727,1010,616.581,129.346,data\classification\repurchase_rfm_train.arff,data\classification\repurchase_rfm_later.arff,3.8.6

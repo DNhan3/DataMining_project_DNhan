@@ -1,0 +1,51 @@
+Method: NAIVEBAYES (weka.classifiers.bayes.NaiveBayes)
+Options: -D
+Features: all
+Train: C:\Users\carot\OneDrive\Documents\GitHub\DataMining_project\.claude\worktrees\project-planning-submission-fcc4c5\dist\ITCSIU24001-ITCSIU24008-ITCSIU24063-ITCSIU24081_PhucAn-ChiBao-DucNhan-DucThinh\code\data\classification\repurchase_rfm_train.arff (3145 instances, 3 attributes)
+
+=== 10-fold cross-validation (seed 42) ===
+Correctly Classified Instances        2183               69.4118 %
+Incorrectly Classified Instances       962               30.5882 %
+Kappa statistic                          0.3891
+Mean absolute error                      0.346 
+Root mean squared error                  0.4658
+Relative absolute error                 69.2817 %
+Root relative squared error             93.2174 %
+Total Number of Instances             3145     
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.723    0.333    0.670      0.723    0.695      0.390    0.756     0.697     no
+                 0.667    0.277    0.720      0.667    0.693      0.390    0.756     0.781     yes
+Weighted Avg.    0.694    0.304    0.696      0.694    0.694      0.390    0.756     0.740     
+=== Confusion Matrix ===
+
+    a    b   <-- classified as
+ 1098  421 |    a = no
+  541 1085 |    b = yes
+
+Mean per fold over 1 repeat(s): build 10.7 ms, predict 0.5 ms; per-fold results in NAIVEBAYES_run1796591359163_folds.csv
+
+Full training fit: 8.3 ms, saved to C:\Users\carot\OneDrive\Documents\GitHub\DataMining_project\.claude\worktrees\project-planning-submission-fcc4c5\dist\ITCSIU24001-ITCSIU24008-ITCSIU24063-ITCSIU24081_PhucAn-ChiBao-DucNhan-DucThinh\code\output\NAIVEBAYES.model
+
+=== Test file: C:\Users\carot\OneDrive\Documents\GitHub\DataMining_project\.claude\worktrees\project-planning-submission-fcc4c5\dist\ITCSIU24001-ITCSIU24008-ITCSIU24063-ITCSIU24081_PhucAn-ChiBao-DucNhan-DucThinh\code\data\classification\repurchase_rfm_later.arff ===
+Correctly Classified Instances        2265               67.2506 %
+Incorrectly Classified Instances      1103               32.7494 %
+Kappa statistic                          0.3491
+Mean absolute error                      0.3569
+Root mean squared error                  0.483 
+Relative absolute error                 71.7108 %
+Root relative squared error             96.999  %
+Total Number of Instances             3368     
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.726    0.368    0.599      0.726    0.656      0.355    0.740     0.628     no
+                 0.632    0.274    0.753      0.632    0.687      0.355    0.740     0.800     yes
+Weighted Avg.    0.673    0.314    0.687      0.673    0.674      0.355    0.740     0.726     
+=== Confusion Matrix ===
+
+    a    b   <-- classified as
+ 1054  397 |    a = no
+  706 1211 |    b = yes
+Test prediction: 2.9 ms for 3368 instances

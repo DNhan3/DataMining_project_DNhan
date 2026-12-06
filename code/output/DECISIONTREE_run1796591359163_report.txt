@@ -1,0 +1,65 @@
+Method: DECISIONTREE (weka.classifiers.trees.J48)
+Options: -C 0.25 -M 2
+Features: all
+Train: C:\Users\carot\OneDrive\Documents\GitHub\DataMining_project\.claude\worktrees\project-planning-submission-fcc4c5\dist\ITCSIU24001-ITCSIU24008-ITCSIU24063-ITCSIU24081_PhucAn-ChiBao-DucNhan-DucThinh\code\data\classification\repurchase_rfm_train.arff (3145 instances, 3 attributes)
+
+=== 10-fold cross-validation (seed 42) ===
+Correctly Classified Instances        2187               69.539  %
+Incorrectly Classified Instances       958               30.461  %
+Kappa statistic                          0.3906
+Mean absolute error                      0.4043
+Root mean squared error                  0.4516
+Relative absolute error                 80.944  %
+Root relative squared error             90.3641 %
+Total Number of Instances             3145     
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.698    0.308    0.680      0.698    0.689      0.391    0.740     0.679     no
+                 0.692    0.302    0.711      0.692    0.702      0.391    0.740     0.741     yes
+Weighted Avg.    0.695    0.304    0.696      0.695    0.695      0.391    0.740     0.711     
+=== Confusion Matrix ===
+
+    a    b   <-- classified as
+ 1061  458 |    a = no
+  500 1126 |    b = yes
+
+Mean per fold over 1 repeat(s): build 20.3 ms, predict 0.4 ms; per-fold results in DECISIONTREE_run1796591359163_folds.csv
+
+Full training fit: 8.9 ms, saved to C:\Users\carot\OneDrive\Documents\GitHub\DataMining_project\.claude\worktrees\project-planning-submission-fcc4c5\dist\ITCSIU24001-ITCSIU24008-ITCSIU24063-ITCSIU24081_PhucAn-ChiBao-DucNhan-DucThinh\code\output\DECISIONTREE.model
+
+J48 pruned tree
+------------------
+
+recency_days <= 129
+|   monetary_gbp <= 208.36: no (331.0/94.0)
+|   monetary_gbp > 208.36
+|   |   frequency <= 1: no (445.0/199.0)
+|   |   frequency > 1: yes (1593.0/459.0)
+recency_days > 129: no (776.0/199.0)
+
+Number of Leaves  : 	4
+
+Size of the tree : 	7
+
+=== Test file: C:\Users\carot\OneDrive\Documents\GitHub\DataMining_project\.claude\worktrees\project-planning-submission-fcc4c5\dist\ITCSIU24001-ITCSIU24008-ITCSIU24063-ITCSIU24081_PhucAn-ChiBao-DucNhan-DucThinh\code\data\classification\repurchase_rfm_later.arff ===
+Correctly Classified Instances        2282               67.7553 %
+Incorrectly Classified Instances      1086               32.2447 %
+Kappa statistic                          0.3539
+Mean absolute error                      0.4226
+Root mean squared error                  0.466 
+Relative absolute error                 84.9291 %
+Root relative squared error             93.5966 %
+Total Number of Instances             3368     
+=== Detailed Accuracy By Class ===
+
+                 TP Rate  FP Rate  Precision  Recall   F-Measure  MCC      ROC Area  PRC Area  Class
+                 0.698    0.338    0.610      0.698    0.651      0.357    0.692     0.574     no
+                 0.662    0.302    0.743      0.662    0.700      0.357    0.692     0.702     yes
+Weighted Avg.    0.678    0.317    0.686      0.678    0.679      0.357    0.692     0.647     
+=== Confusion Matrix ===
+
+    a    b   <-- classified as
+ 1013  438 |    a = no
+  648 1269 |    b = yes
+Test prediction: 0.9 ms for 3368 instances

@@ -1,0 +1,26 @@
+UCI Online Retail dataset attribution
+
+Creator: Daqing Chen.
+Citation: Chen, D. (2015). Online Retail [Dataset]. UCI Machine Learning
+Repository. https://doi.org/10.24432/C5BW33
+Source: https://archive.ics.uci.edu/dataset/352/online+retail
+License: Creative Commons Attribution 4.0 International (CC BY 4.0).
+License terms: https://creativecommons.org/licenses/by/4.0/
+Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+The license permits sharing and adaptation with appropriate credit, a link to
+the license, and an indication of changes. Retain this attribution when sharing.
+
+online_retail.zip and Online Retail.xlsx are redistributed without modification
+relative to the original local source_metadata.json SHA-256 records. The archive
+contains the same workbook. This packaging operation did not download, clean,
+edit, or replace the raw data.
+
+data/processed contains existing derived data. The transformations are described
+in docs/data_preparation_policy.md, docs/data_preparation_report.md and
+configs/cleaning_policy.json. No derived data was regenerated for this package.
+
+Dataset license and citation verified against the UCI page on 2026-12-04.
+This notice covers the dataset; it does not assign a license to project code,
+third-party software, or the group's report. No Java, WEKA, Python environment,
+or dependency binaries are bundled.
