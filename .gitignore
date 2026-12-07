@@ -1,0 +1,26 @@
+# Datasets (do not upload)
+code/data/
+
+# Generated outputs
+code/output/
+code/output_classify.log
+
+# Common data file types
+*.arff
+*.csv
+*.parquet
+*.xlsx
+*.model
+
+# Python / OS / editor
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Libraries
+code/lib/
+*.jar
